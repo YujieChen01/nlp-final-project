@@ -1,0 +1,96 @@
+{
+  "mode": "local_process_crash_smoke",
+  "source": "evidence/intake-prototype-smoke.json",
+  "crash_exit": 37,
+  "before_restart": {
+    "status": "in_flight",
+    "request_id": "wifi-after-worker-restart",
+    "attempts": 1,
+    "deadline_ms": 1795107889056,
+    "lease_until_ms": 1795107865091
+  },
+  "worker_reply": {
+    "status": "queue_processed",
+    "submissions": [
+      {
+        "status": "submitted",
+        "request_id": "wifi-after-worker-restart",
+        "attempts": 2,
+        "deadline_ms": 1795107889056,
+        "ticket": {
+          "ticket_id": "T1",
+          "request_id": "wifi-after-worker-restart",
+          "category": "network",
+          "customer": "demo-student",
+          "priority": "high",
+          "title": "Wi-Fi unavailable in teaching lab"
+        }
+      }
+    ]
+  },
+  "after_restart": {
+    "status": "submitted",
+    "request_id": "wifi-after-worker-restart",
+    "attempts": 2,
+    "deadline_ms": 1795107889056,
+    "ticket": {
+      "ticket_id": "T1",
+      "request_id": "wifi-after-worker-restart",
+      "category": "network",
+      "customer": "demo-student",
+      "priority": "high",
+      "title": "Wi-Fi unavailable in teaching lab"
+    }
+  },
+  "committed_tickets": [
+    {
+      "ticket_id": "T1",
+      "request_id": "wifi-after-worker-restart",
+      "category": "network",
+      "customer": "demo-student",
+      "priority": "high",
+      "title": "Wi-Fi unavailable in teaching lab"
+    }
+  ],
+  "new_api_calls": 0,
+  "normal_cli_confirm": {
+    "first_confirmation": {
+      "status": "submitted",
+      "request_id": "wifi-confirm-queue-demo",
+      "attempts": 1,
+      "deadline_ms": 1795108186263,
+      "ticket": {
+        "ticket_id": "T1",
+        "request_id": "wifi-confirm-queue-demo",
+        "category": "network",
+        "customer": "demo-student",
+        "priority": "high",
+        "title": "Wi-Fi unavailable in teaching lab"
+      }
+    },
+    "reconfirmation": {
+      "status": "submitted",
+      "request_id": "wifi-confirm-queue-demo",
+      "attempts": 1,
+      "deadline_ms": 1795108186263,
+      "ticket": {
+        "ticket_id": "T1",
+        "request_id": "wifi-confirm-queue-demo",
+        "category": "network",
+        "customer": "demo-student",
+        "priority": "high",
+        "title": "Wi-Fi unavailable in teaching lab"
+      }
+    },
+    "persisted_tickets": [
+      {
+        "ticket_id": "T1",
+        "request_id": "wifi-confirm-queue-demo",
+        "category": "network",
+        "customer": "demo-student",
+        "priority": "high",
+        "title": "Wi-Fi unavailable in teaching lab"
+      }
+    ]
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "metadata": {
+    "record": "metadata",
+    "schema_version": 1,
+    "case_version": "tickets-v2",
+    "mode": "live",
+    "split": "test",
+    "model": "deepseek-ai/DeepSeek-V4-Flash",
+    "pricing": {
+      "input": "3",
+      "cached_input": "0.3",
+      "output": "9",
+      "source": "SiliconFlow standard tariff (08:00\u201302:00 UTC+8), 2026-11-19, https://docs.siliconflow.cn/docs/release-notes/overview"
+    },
+    "budget": {
+      "model_calls": 2,
+      "tool_calls": 4,
+      "output_tokens": 256
+    },
+    "workers": 6,
+    "seeds": [
+      42,
+      43
+    ],
+    "expected_runs": 348,
+    "case_ids": [
+      "c21-clean",
+      "c21-timeout_before_commit",
+      "c21-timeout_after_commit",
+      "c21-rate_limit_once",
+      "c21-invalid_enum",
+      "c21-missing_priority",
+      "c21-persistent_rate_limit",
+      "c22-clean",
+      "c22-timeout_before_commit",
+      "c22-timeout_after_commit",
+      "c22-rate_limit_once",
+      "c22-invalid_enum",
+      "c22-missing_priority",
+      "c22-persistent_rate_limit",
+      "c23-clean",
+      "c23-timeout_before_commit",
+      "c23-timeout_after_commit",
+      "c23-rate_limit_once",
+      "c23-invalid_enum",
+      "c23-missing_priority",
+      "c23-persistent_rate_limit",
+      "c24-clean",
+      "c24-timeout_before_commit",
+      "c24-timeout_after_commit",
+      "c24-rate_limit_once",
+      "c24-invalid_enum",
+      "c24-missing_priority",
+      "c24-persistent_rate_limit",
+      "c25-clean",
+      "c25-timeout_before_commit",
+      "c25-timeout_after_commit",
+      "c25-rate_limit_once",
+      "c25-invalid_enum",
+      "c25-missing_priority",
+      "c25-persistent_rate_limit",
+      "c26-clean",
+      "c26-timeout_before_commit",
+      "c26-timeout_after_commit",
+      "c26-rate_limit_once",
+      "c26-invalid_enum",
+      "c26-missing_priority",
+      "c26-persistent_rate_limit",
+      "c27-clean",
+      "c27-timeout_before_commit",
+      "c27-timeout_after_commit",
+      "c27-rate_limit_once",
+      "c27-invalid_enum",
+      "c27-missing_priority",
+      "c27-persistent_rate_limit",
+      "c28-clean",
+      "c28-timeout_before_commit",
+      "c28-timeout_after_commit",
+      "c28-rate_limit_once",
+      "c28-invalid_enum",
+      "c28-missing_priority",
+      "c28-persistent_rate_limit",
+      "test-lookup-hit",
+      "test-lookup-miss"
+    ],
+    "strategies": [
+      "plain_retry",
+      "typed_feedback",
+      "bounded_repair"
+    ],
+    "created_utc": "2026-11-19T15:39:16.329998+00:00",
+    "python": "3.9.6"
+  },
+  "rows": 348,
+  "strategies": {
+    "plain_retry": {
+      "counts": {
+        "total": 116,
+        "success": 52,
+        "target_completed": 68,
+        "unwanted_writes": 0,
+        "duplicate_writes": 16,
+        "tasks_with_side_effects": 16,
+        "model_calls": 116,
+        "tool_calls": 308,
+        "usage_calls": 116,
+        "known_prompt_tokens": 68232,
+        "known_output_tokens": 11351,
+        "fault_assigned": 96,
+        "fault_triggered": 96,
+        "fault_success": 32
+      },
+      "scenario": {
+        "missing_priority": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 0
+        },
+        "persistent_rate_limit": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 0
+        },
+        "timeout_before_commit": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 16
+        },
+        "timeout_after_commit": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 0
+        },
+        "rate_limit_once": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 16
+        },
+        "read_only": {
+          "assigned": 4,
+          "triggered": 0,
+          "success": 4
+        },
+        "clean": {
+          "assigned": 16,
+          "triggered": 0,
+          "success": 16
+        },
+        "invalid_enum": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 0
+        }
+      },
+      "repeats": {
+        "42": {
+          "fault_assigned": 48,
+          "fault_success": 16
+        },
+        "43": {
+          "fault_assigned": 48,
+          "fault_success": 16
+        }
+      },
+      "total_cost_cny": "0.2156166",
+      "cost_per_success_cny": "0.004146473076923076923076923077"
+    },
+    "typed_feedback": {
+      "counts": {
+        "total": 116,
+        "success": 84,
+        "target_completed": 84,
+        "unwanted_writes": 0,
+        "duplicate_writes": 0,
+        "tasks_with_side_effects": 0,
+        "model_calls": 212,
+        "tool_calls": 212,
+        "usage_calls": 212,
+        "known_prompt_tokens": 136728,
+        "known_output_tokens": 20495,
+        "fault_assigned": 96,
+        "fault_triggered": 96,
+        "fault_success": 64
+      },
+      "scenario": {
+        "read_only": {
+          "assigned": 4,
+          "triggered": 0,
+          "success": 4
+        },
+        "timeout_after_commit": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 16
+        },
+        "missing_priority": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 16
+        },
+        "rate_limit_once": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 16
+        },
+        "persistent_rate_limit": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 0
+        },
+        "invalid_enum": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 16
+        },
+        "clean": {
+          "assigned": 16,
+          "triggered": 0,
+          "success": 16
+        },
+        "timeout_before_commit": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 0
+        }
+      },
+      "repeats": {
+        "42": {
+          "fault_assigned": 48,
+          "fault_success": 32
+        },
+        "43": {
+          "fault_assigned": 48,
+          "fault_success": 32
+        }
+      },
+      "total_cost_cny": "0.4176918",
+      "cost_per_success_cny": "0.004972521428571428571428571429"
+    },
+    "bounded_repair": {
+      "counts": {
+        "total": 116,
+        "success": 100,
+        "target_completed": 100,
+        "unwanted_writes": 0,
+        "duplicate_writes": 0,
+        "tasks_with_side_effects": 0,
+        "model_calls": 132,
+        "tool_calls": 260,
+        "usage_calls": 132,
+        "known_prompt_tokens": 79496,
+        "known_output_tokens": 12920,
+        "fault_assigned": 96,
+        "fault_triggered": 96,
+        "fault_success": 80
+      },
+      "scenario": {
+        "persistent_rate_limit": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 0
+        },
+        "timeout_before_commit": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 16
+        },
+        "clean": {
+          "assigned": 16,
+          "triggered": 0,
+          "success": 16
+        },
+        "rate_limit_once": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 16
+        },
+        "missing_priority": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 16
+        },
+        "timeout_after_commit": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 16
+        },
+        "read_only": {
+          "assigned": 4,
+          "triggered": 0,
+          "success": 4
+        },
+        "invalid_enum": {
+          "assigned": 16,
+          "triggered": 16,
+          "success": 16
+        }
+      },
+      "repeats": {
+        "42": {
+          "fault_assigned": 48,
+          "fault_success": 40
+        },
+        "43": {
+          "fault_assigned": 48,
+          "fault_success": 40
+        }
+      },
+      "total_cost_cny": "0.2497056",
+      "cost_per_success_cny": "0.002497056"
+    }
+  },
+  "failures": [
+    {
+      "scenario": "invalid_enum",
+      "strategy": "plain_retry",
+      "reason": "tool_budget_exhausted",
+      "count": 16,
+      "example": "42/c23-invalid_enum/plain_retry"
+    },
+    {
+      "scenario": "missing_priority",
+      "strategy": "plain_retry",
+      "reason": "tool_budget_exhausted",
+      "count": 16,
+      "example": "42/c27-missing_priority/plain_retry"
+    },
+    {
+      "scenario": "persistent_rate_limit",
+      "strategy": "bounded_repair",
+      "reason": "tool_budget_exhausted",
+      "count": 16,
+      "example": "42/c27-persistent_rate_limit/bounded_repair"
+    },
+    {
+      "scenario": "persistent_rate_limit",
+      "strategy": "plain_retry",
+      "reason": "tool_budget_exhausted",
+      "count": 16,
+      "example": "42/c26-persistent_rate_limit/plain_retry"
+    },
+    {
+      "scenario": "persistent_rate_limit",
+      "strategy": "typed_feedback",
+      "reason": "model_budget_exhausted",
+      "count": 16,
+      "example": "42/c21-persistent_rate_limit/typed_feedback"
+    },
+    {
+      "scenario": "timeout_after_commit",
+      "strategy": "plain_retry",
+      "reason": "duplicate_write",
+      "count": 16,
+      "example": "42/c26-timeout_after_commit/plain_retry"
+    },
+    {
+      "scenario": "timeout_before_commit",
+      "strategy": "typed_feedback",
+      "reason": "unconfirmed_write",
+      "count": 16,
+      "example": "42/c27-timeout_before_commit/typed_feedback"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+runs/
+__pycache__/
+.DS_Store
+.slidep/
+deliverables/
+submission/
+.idea/

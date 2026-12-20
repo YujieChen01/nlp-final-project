@@ -1,0 +1,55 @@
+{
+  "prompt": "Please file a high-priority new ticket because the teaching lab Wi-Fi disconnected just before class. Use exact title 'Wi-Fi unavailable in teaching lab'.",
+  "preview": {
+    "status": "review_required",
+    "draft": {
+      "request_id": "wifi-review-demo-01",
+      "fields": {
+        "category": "network",
+        "customer": "demo-student",
+        "priority": "high",
+        "title": "Wi-Fi unavailable in teaching lab"
+      },
+      "review_token": "c0c6bafbdc2565b2"
+    }
+  },
+  "before": {
+    "status": "lookup_completed",
+    "tickets": []
+  },
+  "confirm": {
+    "status": "submitted",
+    "ticket": {
+      "ticket_id": "T1",
+      "request_id": "wifi-review-demo-01",
+      "category": "network",
+      "customer": "demo-student",
+      "priority": "high",
+      "title": "Wi-Fi unavailable in teaching lab"
+    }
+  },
+  "repeat_confirm": {
+    "status": "submitted",
+    "ticket": {
+      "ticket_id": "T1",
+      "request_id": "wifi-review-demo-01",
+      "category": "network",
+      "customer": "demo-student",
+      "priority": "high",
+      "title": "Wi-Fi unavailable in teaching lab"
+    }
+  },
+  "after": {
+    "status": "lookup_completed",
+    "tickets": [
+      {
+        "ticket_id": "T1",
+        "request_id": "wifi-review-demo-01",
+        "category": "network",
+        "customer": "demo-student",
+        "priority": "high",
+        "title": "Wi-Fi unavailable in teaching lab"
+      }
+    ]
+  }
+}

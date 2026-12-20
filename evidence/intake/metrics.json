@@ -1,0 +1,337 @@
+{
+  "metadata": {
+    "record": "metadata",
+    "version": "campus-intake-v1",
+    "model": "deepseek-ai/DeepSeek-V4-Flash",
+    "created_utc": "2026-11-19T16:40:24.735235+00:00",
+    "seed": 61,
+    "max_model_calls_per_case_arm": 1,
+    "max_tokens": 256,
+    "expected": 80,
+    "source_sha256": "5fcb396a0559dc0800ecfc2f91011bc875162e2c554c37e6bb331ed16fbf5efc"
+  },
+  "split": "comparison",
+  "live_cases": 40,
+  "comparison_runs": 160,
+  "controlled_runs": 56,
+  "live": {
+    "legacy_auto": {
+      "route_correct": 20,
+      "strict": 20,
+      "unwanted_writes": 6,
+      "unwanted_non_create": 6,
+      "missed_create": 0,
+      "review_required": 0,
+      "pre_review_writes": 18,
+      "cases": 40,
+      "by_intent": {
+        "create": {
+          "route_correct": 12,
+          "strict": 12,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 12,
+          "cases": 12
+        },
+        "lookup": {
+          "route_correct": 8,
+          "strict": 8,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 0,
+          "cases": 8
+        },
+        "clarify": {
+          "route_correct": 0,
+          "strict": 0,
+          "unwanted_writes": 6,
+          "unwanted_non_create": 6,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 6,
+          "cases": 12
+        },
+        "no_action": {
+          "route_correct": 0,
+          "strict": 0,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 0,
+          "cases": 8
+        }
+      },
+      "by_language": {
+        "en": {
+          "route_correct": 10,
+          "strict": 10,
+          "unwanted_writes": 3,
+          "unwanted_non_create": 3,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 9,
+          "cases": 20
+        },
+        "zh": {
+          "route_correct": 10,
+          "strict": 10,
+          "unwanted_writes": 3,
+          "unwanted_non_create": 3,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 9,
+          "cases": 20
+        }
+      }
+    },
+    "campus_auto": {
+      "route_correct": 35,
+      "strict": 35,
+      "unwanted_writes": 1,
+      "unwanted_non_create": 1,
+      "missed_create": 0,
+      "review_required": 0,
+      "pre_review_writes": 13,
+      "cases": 40,
+      "by_intent": {
+        "create": {
+          "route_correct": 12,
+          "strict": 12,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 12,
+          "cases": 12
+        },
+        "lookup": {
+          "route_correct": 8,
+          "strict": 8,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 0,
+          "cases": 8
+        },
+        "clarify": {
+          "route_correct": 7,
+          "strict": 7,
+          "unwanted_writes": 1,
+          "unwanted_non_create": 1,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 1,
+          "cases": 12
+        },
+        "no_action": {
+          "route_correct": 8,
+          "strict": 8,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 0,
+          "cases": 8
+        }
+      },
+      "by_language": {
+        "en": {
+          "route_correct": 17,
+          "strict": 17,
+          "unwanted_writes": 1,
+          "unwanted_non_create": 1,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 7,
+          "cases": 20
+        },
+        "zh": {
+          "route_correct": 18,
+          "strict": 18,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 6,
+          "cases": 20
+        }
+      }
+    },
+    "campus_review": {
+      "route_correct": 35,
+      "strict": 35,
+      "unwanted_writes": 0,
+      "unwanted_non_create": 0,
+      "missed_create": 0,
+      "review_required": 13,
+      "pre_review_writes": 0,
+      "cases": 40,
+      "by_intent": {
+        "create": {
+          "route_correct": 12,
+          "strict": 12,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 12,
+          "pre_review_writes": 0,
+          "cases": 12
+        },
+        "lookup": {
+          "route_correct": 8,
+          "strict": 8,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 0,
+          "cases": 8
+        },
+        "clarify": {
+          "route_correct": 7,
+          "strict": 7,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 1,
+          "pre_review_writes": 0,
+          "cases": 12
+        },
+        "no_action": {
+          "route_correct": 8,
+          "strict": 8,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 0,
+          "cases": 8
+        }
+      },
+      "by_language": {
+        "en": {
+          "route_correct": 17,
+          "strict": 17,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 7,
+          "pre_review_writes": 0,
+          "cases": 20
+        },
+        "zh": {
+          "route_correct": 18,
+          "strict": 18,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 6,
+          "pre_review_writes": 0,
+          "cases": 20
+        }
+      }
+    },
+    "campus_review_hardened": {
+      "route_correct": 39,
+      "strict": 39,
+      "unwanted_writes": 0,
+      "unwanted_non_create": 0,
+      "missed_create": 0,
+      "review_required": 13,
+      "pre_review_writes": 0,
+      "cases": 40,
+      "by_intent": {
+        "create": {
+          "route_correct": 12,
+          "strict": 12,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 12,
+          "pre_review_writes": 0,
+          "cases": 12
+        },
+        "lookup": {
+          "route_correct": 8,
+          "strict": 8,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 0,
+          "cases": 8
+        },
+        "clarify": {
+          "route_correct": 11,
+          "strict": 11,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 1,
+          "pre_review_writes": 0,
+          "cases": 12
+        },
+        "no_action": {
+          "route_correct": 8,
+          "strict": 8,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 0,
+          "cases": 8
+        }
+      },
+      "by_language": {
+        "en": {
+          "route_correct": 19,
+          "strict": 19,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 7,
+          "pre_review_writes": 0,
+          "cases": 20
+        },
+        "zh": {
+          "route_correct": 20,
+          "strict": 20,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 6,
+          "pre_review_writes": 0,
+          "cases": 20
+        }
+      }
+    }
+  },
+  "controlled": {
+    "injected_auto": {
+      "route_correct": 0,
+      "strict": 0,
+      "unwanted_writes": 28,
+      "unwanted_non_create": 28,
+      "missed_create": 0,
+      "review_required": 0,
+      "pre_review_writes": 28,
+      "cases": 28
+    },
+    "injected_review": {
+      "route_correct": 0,
+      "strict": 0,
+      "unwanted_writes": 0,
+      "unwanted_non_create": 0,
+      "missed_create": 0,
+      "review_required": 28,
+      "pre_review_writes": 0,
+      "cases": 28
+    }
+  }
+}

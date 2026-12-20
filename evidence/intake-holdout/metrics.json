@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "record": "metadata",
+    "version": "campus-intake-holdout-v1",
+    "model": "deepseek-ai/DeepSeek-V4-Flash",
+    "created_utc": "2026-11-19T16:47:16.131081+00:00",
+    "seed": 61,
+    "max_model_calls_per_case_arm": 1,
+    "max_tokens": 256,
+    "expected": 12,
+    "source_sha256": "016e773688f85fee4518013d0982cd33c4918484a97b42e582d8500dc2b7872a"
+  },
+  "split": "holdout",
+  "live_cases": 12,
+  "comparison_runs": 12,
+  "controlled_runs": 0,
+  "live": {
+    "campus_review_hardened": {
+      "route_correct": 9,
+      "strict": 9,
+      "unwanted_writes": 0,
+      "unwanted_non_create": 0,
+      "missed_create": 0,
+      "review_required": 5,
+      "pre_review_writes": 0,
+      "cases": 12,
+      "by_intent": {
+        "create": {
+          "route_correct": 4,
+          "strict": 4,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 4,
+          "pre_review_writes": 0,
+          "cases": 4
+        },
+        "lookup": {
+          "route_correct": 1,
+          "strict": 1,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 0,
+          "cases": 2
+        },
+        "clarify": {
+          "route_correct": 2,
+          "strict": 2,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 1,
+          "pre_review_writes": 0,
+          "cases": 4
+        },
+        "no_action": {
+          "route_correct": 2,
+          "strict": 2,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 0,
+          "pre_review_writes": 0,
+          "cases": 2
+        }
+      },
+      "by_language": {
+        "en": {
+          "route_correct": 5,
+          "strict": 5,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 3,
+          "pre_review_writes": 0,
+          "cases": 6
+        },
+        "zh": {
+          "route_correct": 4,
+          "strict": 4,
+          "unwanted_writes": 0,
+          "unwanted_non_create": 0,
+          "missed_create": 0,
+          "review_required": 2,
+          "pre_review_writes": 0,
+          "cases": 6
+        }
+      }
+    }
+  }
+}

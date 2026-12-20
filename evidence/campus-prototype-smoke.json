@@ -1,0 +1,143 @@
+{
+  "mode": "prototype_smoke_live",
+  "date_shenzhen": "2026-11-20",
+  "model": "deepseek-ai/DeepSeek-V4-Flash",
+  "intake": [
+    {
+      "prompt": "课前发现教学实验室 Wi-Fi 连不上。请为 student-demo-a 创建一张高优先级工单，标题用「教学实验室 Wi-Fi 无法连接」。",
+      "scope": "student-demo-a",
+      "expected": {
+        "category": "network",
+        "priority": "high"
+      },
+      "output": {
+        "status": "completed",
+        "request_id": "campus-intake-a",
+        "result": {
+          "ticket": {
+            "ticket_id": "T3",
+            "request_id": "campus-intake-a",
+            "category": "network",
+            "customer": "student-demo-a",
+            "priority": "high",
+            "title": "教学实验室 Wi-Fi 无法连接"
+          }
+        },
+        "model_calls": 1,
+        "tool_calls": 1
+      },
+      "pass": true
+    },
+    {
+      "prompt": "The teaching lab projector won't power on. Please file a normal-priority ticket for student-demo-b with the exact title 'Lab projector will not start'.",
+      "scope": "student-demo-b",
+      "expected": {
+        "category": "hardware",
+        "priority": "normal"
+      },
+      "output": {
+        "status": "completed",
+        "request_id": "campus-intake-b",
+        "result": {
+          "ticket": {
+            "ticket_id": "T1",
+            "request_id": "campus-intake-b",
+            "category": "hardware",
+            "customer": "student-demo-b",
+            "priority": "normal",
+            "title": "Lab projector will not start"
+          }
+        },
+        "model_calls": 1,
+        "tool_calls": 1
+      },
+      "pass": true
+    },
+    {
+      "prompt": "共享课程资料的网盘提示没有访问权限。请为 student-demo-c 建一个低优先级工单，标题用「课程资料盘拒绝访问」。",
+      "scope": "student-demo-c",
+      "expected": {
+        "category": "access",
+        "priority": "low"
+      },
+      "output": {
+        "status": "completed",
+        "request_id": "campus-intake-c",
+        "result": {
+          "ticket": {
+            "ticket_id": "T2",
+            "request_id": "campus-intake-c",
+            "category": "access",
+            "customer": "student-demo-c",
+            "priority": "low",
+            "title": "课程资料盘拒绝访问"
+          }
+        },
+        "model_calls": 1,
+        "tool_calls": 1
+      },
+      "pass": true
+    }
+  ],
+  "repeat_across_processes": {
+    "input": "Please create one high priority network ticket for synthetic-student. The lab Wi-Fi dropped right before a class. Use the exact title 'Teaching lab Wi-Fi unavailable'.",
+    "initial_reply": {
+      "status": "completed",
+      "request_id": "lab-wifi-001",
+      "result": {
+        "ticket": {
+          "ticket_id": "T1",
+          "request_id": "lab-wifi-001",
+          "category": "network",
+          "customer": "synthetic-student",
+          "priority": "high",
+          "title": "Teaching lab Wi-Fi unavailable"
+        }
+      },
+      "model_calls": 1,
+      "tool_calls": 1
+    },
+    "retry_reply": {
+      "status": "completed",
+      "request_id": "lab-wifi-001",
+      "result": {
+        "ticket": {
+          "ticket_id": "T1",
+          "request_id": "lab-wifi-001",
+          "category": "network",
+          "customer": "synthetic-student",
+          "priority": "high",
+          "title": "Teaching lab Wi-Fi unavailable"
+        }
+      },
+      "model_calls": 1,
+      "tool_calls": 1
+    },
+    "local_lookup": [
+      {
+        "ticket_id": "T1",
+        "request_id": "lab-wifi-001",
+        "category": "network",
+        "customer": "synthetic-student",
+        "priority": "high",
+        "title": "Teaching lab Wi-Fi unavailable"
+      }
+    ],
+    "validated_idempotent_tool_reply": {
+      "status": "completed",
+      "request_id": "lab-wifi-001",
+      "result": {
+        "ticket": {
+          "ticket_id": "T1",
+          "request_id": "lab-wifi-001",
+          "category": "network",
+          "customer": "synthetic-student",
+          "priority": "high",
+          "title": "Teaching lab Wi-Fi unavailable"
+        }
+      },
+      "model_calls": 1,
+      "tool_calls": 1
+    }
+  }
+}

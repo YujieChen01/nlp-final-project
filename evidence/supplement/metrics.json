@@ -1,0 +1,350 @@
+{
+  "metadata": {
+    "mode": "paired_replay",
+    "model": "deepseek-ai/DeepSeek-V4-Flash",
+    "budget": {
+      "model_calls": 2,
+      "tool_calls": 4,
+      "output_tokens": 256
+    },
+    "source_case_version": "tickets-v2",
+    "source_sha256": "bd45671f816817b6582a1c018b3b03285d23590e1ff50dc2c34ad2efd1f1c0e4",
+    "source_run_count": 348,
+    "new_api_calls": 0
+  },
+  "runs": 448,
+  "experiments": {
+    "visibility": {
+      "before_commit": {
+        "plain_retry": {
+          "runs": 16,
+          "success": 16,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 16,
+          "tool_attempts": 32,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0285600"
+        },
+        "single_lookup": {
+          "runs": 16,
+          "success": 16,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 16,
+          "tool_attempts": 48,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0285600"
+        },
+        "double_lookup": {
+          "runs": 16,
+          "success": 16,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 16,
+          "tool_attempts": 64,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0285600"
+        },
+        "verify_only": {
+          "runs": 16,
+          "success": 0,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 16,
+          "tool_attempts": 64,
+          "unconfirmed": 16,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0285600"
+        }
+      },
+      "lag_0": {
+        "plain_retry": {
+          "runs": 16,
+          "success": 0,
+          "unwanted_writes": 0,
+          "duplicate_writes": 16,
+          "model_calls": 16,
+          "tool_attempts": 32,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        },
+        "single_lookup": {
+          "runs": 16,
+          "success": 16,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 16,
+          "tool_attempts": 32,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        },
+        "double_lookup": {
+          "runs": 16,
+          "success": 16,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 16,
+          "tool_attempts": 32,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        },
+        "verify_only": {
+          "runs": 16,
+          "success": 16,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 16,
+          "tool_attempts": 32,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        }
+      },
+      "lag_1": {
+        "plain_retry": {
+          "runs": 16,
+          "success": 0,
+          "unwanted_writes": 0,
+          "duplicate_writes": 16,
+          "model_calls": 16,
+          "tool_attempts": 32,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        },
+        "single_lookup": {
+          "runs": 16,
+          "success": 0,
+          "unwanted_writes": 0,
+          "duplicate_writes": 16,
+          "model_calls": 16,
+          "tool_attempts": 48,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        },
+        "double_lookup": {
+          "runs": 16,
+          "success": 16,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 16,
+          "tool_attempts": 48,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        },
+        "verify_only": {
+          "runs": 16,
+          "success": 16,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 16,
+          "tool_attempts": 48,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        }
+      },
+      "lag_2": {
+        "plain_retry": {
+          "runs": 16,
+          "success": 0,
+          "unwanted_writes": 0,
+          "duplicate_writes": 16,
+          "model_calls": 16,
+          "tool_attempts": 32,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        },
+        "single_lookup": {
+          "runs": 16,
+          "success": 0,
+          "unwanted_writes": 0,
+          "duplicate_writes": 16,
+          "model_calls": 16,
+          "tool_attempts": 48,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        },
+        "double_lookup": {
+          "runs": 16,
+          "success": 0,
+          "unwanted_writes": 0,
+          "duplicate_writes": 16,
+          "model_calls": 16,
+          "tool_attempts": 64,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        },
+        "verify_only": {
+          "runs": 16,
+          "success": 16,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 16,
+          "tool_attempts": 64,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        }
+      },
+      "lag_3": {
+        "plain_retry": {
+          "runs": 16,
+          "success": 0,
+          "unwanted_writes": 0,
+          "duplicate_writes": 16,
+          "model_calls": 16,
+          "tool_attempts": 32,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        },
+        "single_lookup": {
+          "runs": 16,
+          "success": 0,
+          "unwanted_writes": 0,
+          "duplicate_writes": 16,
+          "model_calls": 16,
+          "tool_attempts": 48,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        },
+        "double_lookup": {
+          "runs": 16,
+          "success": 0,
+          "unwanted_writes": 0,
+          "duplicate_writes": 16,
+          "model_calls": 16,
+          "tool_attempts": 64,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        },
+        "verify_only": {
+          "runs": 16,
+          "success": 0,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 16,
+          "tool_attempts": 64,
+          "unconfirmed": 16,
+          "committed_unconfirmed": 16,
+          "estimated_cny": "0.0301584"
+        }
+      }
+    },
+    "write_verification": {
+      "timeout_before_commit": {
+        "full": {
+          "runs": 16,
+          "success": 16,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 16,
+          "tool_attempts": 48,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0285600"
+        },
+        "ablated": {
+          "runs": 16,
+          "success": 16,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 16,
+          "tool_attempts": 32,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0285600"
+        }
+      },
+      "timeout_after_commit": {
+        "full": {
+          "runs": 16,
+          "success": 16,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 16,
+          "tool_attempts": 32,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        },
+        "ablated": {
+          "runs": 16,
+          "success": 0,
+          "unwanted_writes": 0,
+          "duplicate_writes": 16,
+          "model_calls": 16,
+          "tool_attempts": 32,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0301584"
+        }
+      }
+    },
+    "enum_normalization": {
+      "invalid_enum": {
+        "full": {
+          "runs": 16,
+          "success": 16,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 16,
+          "tool_attempts": 32,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0286410"
+        },
+        "ablated": {
+          "runs": 16,
+          "success": 16,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 32,
+          "tool_attempts": 32,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0635490"
+        }
+      },
+      "missing_priority": {
+        "full": {
+          "runs": 16,
+          "success": 16,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 32,
+          "tool_attempts": 32,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0630450"
+        },
+        "ablated": {
+          "runs": 16,
+          "success": 16,
+          "unwanted_writes": 0,
+          "duplicate_writes": 0,
+          "model_calls": 32,
+          "tool_attempts": 32,
+          "unconfirmed": 0,
+          "committed_unconfirmed": 0,
+          "estimated_cny": "0.0630450"
+        }
+      }
+    }
+  }
+}
